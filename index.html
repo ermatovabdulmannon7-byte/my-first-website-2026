@@ -5,73 +5,139 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My First Website</title>
+    <title>WebPro - Professional Website</title>
 
-    <link rel="stylesheet" href="style.css"><title>Professional Website | Veb-sayt yaratish</title>
-
-<meta name="description"
-content="Biz bizneslar uchun zamonaviy va professional veb-saytlar yaratamiz.">
-
-<meta name="keywords"
-content="veb-sayt, web design, website, biznes">
-
-<meta name="author" content="My Website">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<nav class="navbar">
-    <div class="logo">MY WEBSITE</div>
 
-    <ul>
-        <li><a href="#home">Bosh sahifa</a></li>
-        <li><a href="#about">Biz haqimizda</a></li>
-        <li><a href="#services">Xizmatlar</a></li>
-        <li><a href="#contact">Aloqa</a></li>
-    </ul>
-</nav>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
 
-</nav>
-    <header><header id="home"></header>
-        <h1>MENING PROFESSIONAL SAYTIM</h1>
-        <p>Professional website yaratishni o‘rganyapman!</p>
+            <div class="logo">WebPro</div>
+
+            <ul>
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+
+        </nav>
     </header>
 
+
+    <!-- HERO SECTION -->
     <main>
-       <main>
-<main id="about"></main>
-    <h1>Bizning kompaniyamiz</h1>
 
-    <h2>Biz nima qilamiz?</h2>
+        <section id="home" class="hero">
 
-    
-    <h2>Bizning xizmatlarimiz</h2>
-    <section id="services">
-    <h2>Bizning xizmatlarimiz</h2>
-    <p>Biz professional veb-saytlar yaratamiz.</p>
-</section>
-<img
-    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
-    alt="Dasturchining ish stoli"
-    width="400"
->
-    <button onclick="salomBer()">Batafsil ma'lumot</button>
-<a href="https://google.com">Google saytiga o'tish</a>
-    
-<section id="contact">
+            <h1>Biznesingiz uchun zamonaviy veb-saytlar</h1>
+
+            <p id="hero-text">
+    Biz sizning biznesingizni internetda rivojlantiramiz.
+</p>
+<button class="hero-button" onclick="showMessage()">
+    Biz bilan bog‘laning
+</button>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+
+            <section id="about">
+
+    <h2>Biz haqimizda</h2>
+
+    <p>
+        Biz zamonaviy va professional veb-saytlar
+        yaratishga ixtisoslashganmiz.
+    </p>
+
+    <img
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72"
+        alt="Zamonaviy ofis"
+        class="about-image"
+    >
+
+
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section id="services">
+
+            <h2>Bizning xizmatlarimiz</h2>
+
+            <div class="service-card">
+                <h3>Website Design</h3>
+                <p>Zamonaviy sayt dizayni.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Web Development</h3>
+                <p>Professional sayt yaratish.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>SEO Optimization</h3>
+                <p>Google uchun optimallashtirish.</p>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+       <section id="contact">
 
     <h2>Biz bilan bog‘laning</h2>
 
-    <p>Bizga yozing, sizga yordam beramiz!</p>
+    <form id="contact-form">
 
-    <a href="https://t.me/USERNAME" target="_blank">
-        <button>Telegram orqali bog‘lanish</button>
-    </a>
+        <input
+            type="text"
+            id="name"
+            placeholder="Ismingiz"
+            required
+        >
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Telefon raqamingiz"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Xabaringiz"
+            required
+        ></textarea>
+
+        <button type="submit">
+            Yuborish
+        </button>
+
+    </form>
+
+    <p id="form-result"></p>
 
 </section>
-</main><h2 id="natija">Xush kelibsiz!</h2>
-
-<button onclick="matnOzgartir()">Meni bosing</button>
     </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 WebPro. All rights reserved.</p>
+
+    </footer>
+
 
     <script src="script.js"></script>
 
